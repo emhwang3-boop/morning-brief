@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 20:16",
+ "at": "2026-12-05 07:30",
  "rules": {
   "slots": 12,
   "tp": 15,
@@ -100,23 +100,29 @@
   "buy": []
  },
  "etfu": {
-  "n": 0,
-  "buy": []
+  "n": 1,
+  "buy": [
+   {
+    "code": "MASK13",
+    "name": "●●●",
+    "en": "●●●"
+   }
+  ]
  },
  "levw": {
   "n": 0,
   "buy": []
  },
  "levu": {
-  "n": 6,
+  "n": 9,
   "buy": [
    {
-    "code": "MASK13",
+    "code": "MASK14",
     "name": "●●●",
     "en": "●●●"
    },
    {
-    "code": "MASK14",
+    "code": "MASK15",
     "name": "●●●",
     "en": "●●●"
    }
@@ -145,114 +151,114 @@
   },
   "SPY": {
    "name": "SPY",
-   "close": 739.18,
-   "r20": -3.6
+   "close": 728.08,
+   "r20": -0.7
   },
   "TLT": {
    "name": "TLT",
-   "close": 79.87,
-   "r20": -2.3
+   "close": 80.51,
+   "r20": -1.7
   }
  },
  "coin": {
   "BTC": {
-   "price": 51349.0,
-   "chg": -2.85,
-   "mom20": -19.95,
+   "price": 48184.4,
+   "chg": -8.83,
+   "mom20": -24.89,
    "state": "short",
    "new": false,
    "asof": "2026-12-04",
-   "turn": 6111988705
+   "turn": 5008380438
   },
   "ETH": {
-   "price": 1572.32,
-   "chg": -2.61,
-   "mom20": -11.13,
+   "price": 1500.58,
+   "chg": -7.05,
+   "mom20": -15.18,
    "state": "short",
    "new": false,
    "asof": "2026-12-04",
-   "turn": 1603229117
+   "turn": 1387490992
   },
   "ALT01": {
-   "price": 917.2,
-   "chg": -2.88,
-   "mom20": 6.17,
+   "price": 60.79,
+   "chg": -11.59,
+   "mom20": -13.5,
    "state": "short",
    "new": false,
    "asof": "2026-12-04",
-   "turn": 570136171,
+   "turn": 511670240,
    "rank": 2,
    "masked": true
   },
   "ALT02": {
-   "price": 67.17,
-   "chg": -2.31,
-   "mom20": -4.43,
+   "price": 925.8,
+   "chg": -1.97,
+   "mom20": 7.16,
    "state": "short",
    "new": false,
    "asof": "2026-12-04",
-   "turn": 545924465,
+   "turn": 367343985,
    "rank": 4,
    "masked": true
   },
   "ALT03": {
-   "price": 0.8176,
-   "chg": -3.88,
-   "mom20": -10.59,
+   "price": 0.7698,
+   "chg": -9.5,
+   "mom20": -15.81,
    "state": "short",
    "new": false,
    "asof": "2026-12-04",
-   "turn": 322142714,
+   "turn": 252514154,
    "rank": 3,
    "masked": true
   },
   "ALT04": {
-   "price": 3.283,
-   "chg": -5.9,
-   "mom20": 8.35,
+   "price": 473.07,
+   "chg": -8.88,
+   "mom20": -18.7,
    "state": "short",
    "new": false,
    "asof": "2026-12-04",
-   "turn": 248371784,
-   "rank": 1,
+   "turn": 168177176,
+   "rank": 5,
    "masked": true
   },
   "ALT05": {
-   "price": 499.65,
-   "chg": -3.76,
-   "mom20": -14.13,
+   "price": 3.173,
+   "chg": -9.06,
+   "mom20": 4.72,
    "state": "short",
    "new": false,
    "asof": "2026-12-04",
-   "turn": 196034078,
-   "rank": 5,
+   "turn": 139410324,
+   "rank": 1,
    "masked": true
   }
  },
  "mom": {
   "kr": [
    {
-    "code": "MASK15",
+    "code": "MASK16",
     "name": "●●●",
     "rank": 1
    },
    {
-    "code": "MASK16",
+    "code": "MASK17",
     "name": "●●●",
     "rank": 2
    },
    {
-    "code": "MASK17",
+    "code": "MASK18",
     "name": "●●●",
     "rank": 3
    },
    {
-    "code": "MASK18",
+    "code": "MASK19",
     "name": "●●●",
     "rank": 4
    },
    {
-    "code": "MASK19",
+    "code": "MASK20",
     "name": "●●●",
     "rank": 5
    }
@@ -260,27 +266,27 @@
   "asof_kr": "2026-11-30",
   "us": [
    {
-    "code": "MASK20",
+    "code": "MASK21",
     "name": "●●●",
     "rank": 1
    },
    {
-    "code": "MASK21",
+    "code": "MASK22",
     "name": "●●●",
     "rank": 2
    },
    {
-    "code": "MASK22",
+    "code": "MASK23",
     "name": "●●●",
     "rank": 3
    },
    {
-    "code": "MASK23",
+    "code": "MASK24",
     "name": "●●●",
     "rank": 4
    },
    {
-    "code": "MASK24",
+    "code": "MASK25",
     "name": "●●●",
     "rank": 5
    }
@@ -288,7 +294,7 @@
   "asof_us": "2026-10-07",
   "etfw": [
    {
-    "code": "MASK25",
+    "code": "MASK26",
     "name": "●●●",
     "rank": 1
    }
@@ -296,14 +302,14 @@
   "levw": [],
   "etfu": [
    {
-    "code": "MASK26",
+    "code": "MASK27",
     "name": "●●●",
     "rank": 1
    }
   ],
   "levu": [
    {
-    "code": "MASK27",
+    "code": "MASK28",
     "name": "●●●",
     "rank": 1
    }
