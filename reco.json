@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 07:30",
+ "at": "2026-12-11 20:18",
  "rules": {
   "slots": 12,
   "tp": 15,
@@ -7,11 +7,11 @@
   "panic_stop": -10
  },
  "kr": {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "regime": {
-   "good": true,
-   "vs_ma60": 1.3,
-   "cycle_exit": false
+   "good": false,
+   "vs_ma60": -0.75,
+   "cycle_exit": true
   },
   "buy12": [
    {
@@ -40,13 +40,13 @@
     "en": "●●●"
    }
   ],
-  "n12": 109,
+  "n12": 42,
   "oversold": [],
   "n_over": 0,
   "panic": {
    "on": false,
    "list": [],
-   "idx3d": 3.38
+   "idx3d": -1.25
   }
  },
  "us": {
@@ -125,23 +125,23 @@
  "rep": {
   "069500": {
    "name": "KODEX 200",
-   "close": 83695.0,
-   "r20": -0.6
+   "close": 78885.0,
+   "r20": -5.1
   },
   "114260": {
    "name": "KODEX 국고채3년",
-   "close": 62905.0,
-   "r20": 0.5
+   "close": 63050.0,
+   "r20": 0.8
   },
   "360750": {
    "name": "TIGER 미국S&P500",
-   "close": 23630.0,
-   "r20": -5.5
+   "close": 23095.0,
+   "r20": -8.1
   },
   "305080": {
    "name": "TIGER 미국채10년선물",
-   "close": 11520.0,
-   "r20": -1.2
+   "close": 11630.0,
+   "r20": -0.1
   },
   "SPY": {
    "name": "SPY",
@@ -156,76 +156,76 @@
  },
  "coin": {
   "BTC": {
-   "price": 47441.8,
-   "chg": -5.93,
-   "mom20": -19.52,
+   "price": 47023.2,
+   "chg": 0.22,
+   "mom20": -21.91,
    "state": "short",
    "new": false,
-   "asof": "2026-12-10",
-   "turn": 1520325011
+   "asof": "2026-12-11",
+   "turn": 1347484187
   },
   "ETH": {
-   "price": 1463.06,
-   "chg": -3.12,
-   "mom20": -9.86,
+   "price": 1465.33,
+   "chg": 1.1,
+   "mom20": -13.07,
    "state": "short",
    "new": false,
-   "asof": "2026-12-10",
-   "turn": 472921308
+   "asof": "2026-12-11",
+   "turn": 426151189
   },
   "ALT01": {
-   "price": 58.93,
-   "chg": -5.5,
-   "mom20": -14.45,
+   "price": 57.45,
+   "chg": -0.93,
+   "mom20": -18.29,
    "state": "short",
    "new": false,
-   "asof": "2026-12-10",
-   "turn": 199953378,
-   "rank": 1,
+   "asof": "2026-12-11",
+   "turn": 174104068,
+   "rank": 2,
    "masked": true
   },
   "ALT02": {
-   "price": 758.03,
-   "chg": -4.68,
-   "mom20": -0.3,
+   "price": 725.64,
+   "chg": -3.07,
+   "mom20": -6.96,
    "state": "short",
    "new": false,
-   "asof": "2026-12-10",
-   "turn": 117689081,
+   "asof": "2026-12-11",
+   "turn": 117741179,
    "rank": 4,
    "masked": true
   },
   "ALT03": {
-   "price": 0.7896,
-   "chg": -3.15,
-   "mom20": -13.3,
+   "price": 0.7807,
+   "chg": -0.03,
+   "mom20": -16.24,
    "state": "short",
    "new": false,
-   "asof": "2026-12-10",
-   "turn": 83739788,
-   "rank": 2,
+   "asof": "2026-12-11",
+   "turn": 77894438,
+   "rank": 3,
    "masked": true
   },
   "ALT04": {
-   "price": 1.0008,
-   "chg": 0.06,
-   "mom20": -0.15,
-   "state": "cash",
+   "price": 444.6,
+   "chg": 0.88,
+   "mom20": -18.96,
+   "state": "short",
    "new": false,
-   "asof": "2026-12-10",
-   "turn": 55869249,
-   "rank": 5,
+   "asof": "2026-12-11",
+   "turn": 49764003,
+   "rank": 1,
    "masked": true
   },
   "ALT05": {
-   "price": 2.638,
-   "chg": -6.09,
-   "mom20": -7.47,
-   "state": "short",
+   "price": 1.0008,
+   "chg": -0.01,
+   "mom20": -0.11,
+   "state": "cash",
    "new": false,
-   "asof": "2026-12-10",
-   "turn": 54416378,
-   "rank": 3,
+   "asof": "2026-12-11",
+   "turn": 45831785,
+   "rank": 5,
    "masked": true
   }
  },
