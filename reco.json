@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 20:18",
+ "at": "2026-12-12 07:30",
  "rules": {
   "slots": 12,
   "tp": 15,
@@ -145,86 +145,86 @@
   },
   "SPY": {
    "name": "SPY",
-   "close": 703.5,
-   "r20": -7.4
+   "close": 705.29,
+   "r20": -6.8
   },
   "TLT": {
    "name": "TLT",
-   "close": 81.55,
-   "r20": 0.8
+   "close": 81.78,
+   "r20": 2.6
   }
  },
  "coin": {
   "BTC": {
-   "price": 47023.2,
-   "chg": 0.22,
-   "mom20": -21.91,
+   "price": 46819.6,
+   "chg": -0.21,
+   "mom20": -22.25,
    "state": "short",
    "new": false,
    "asof": "2026-12-11",
-   "turn": 1347484187
+   "turn": 1295771616
   },
   "ETH": {
-   "price": 1465.33,
-   "chg": 1.1,
-   "mom20": -13.07,
+   "price": 1445.98,
+   "chg": -0.23,
+   "mom20": -14.22,
    "state": "short",
    "new": false,
    "asof": "2026-12-11",
-   "turn": 426151189
+   "turn": 394167162
   },
   "ALT01": {
-   "price": 57.45,
-   "chg": -0.93,
-   "mom20": -18.29,
+   "price": 57.14,
+   "chg": -1.47,
+   "mom20": -18.73,
    "state": "short",
    "new": false,
    "asof": "2026-12-11",
-   "turn": 174104068,
+   "turn": 252124060,
    "rank": 2,
    "masked": true
   },
   "ALT02": {
-   "price": 725.64,
-   "chg": -3.07,
-   "mom20": -6.96,
+   "price": 718.88,
+   "chg": -3.98,
+   "mom20": -7.83,
    "state": "short",
    "new": false,
    "asof": "2026-12-11",
-   "turn": 117741179,
+   "turn": 144496197,
    "rank": 4,
    "masked": true
   },
   "ALT03": {
-   "price": 0.7807,
-   "chg": -0.03,
-   "mom20": -16.24,
+   "price": 0.7748,
+   "chg": -0.78,
+   "mom20": -16.88,
    "state": "short",
    "new": false,
    "asof": "2026-12-11",
-   "turn": 77894438,
+   "turn": 87256245,
    "rank": 3,
    "masked": true
   },
   "ALT04": {
-   "price": 444.6,
-   "chg": 0.88,
-   "mom20": -18.96,
+   "price": 444.2,
+   "chg": 0.79,
+   "mom20": -19.03,
    "state": "short",
    "new": false,
    "asof": "2026-12-11",
-   "turn": 49764003,
+   "turn": 57389145,
    "rank": 1,
    "masked": true
   },
   "ALT05": {
-   "price": 1.0008,
-   "chg": -0.01,
-   "mom20": -0.11,
+   "price": 1.0007,
+   "chg": -0.02,
+   "mom20": -0.12,
    "state": "cash",
    "new": false,
    "asof": "2026-12-11",
-   "turn": 45831785,
+   "turn": 49742748,
    "rank": 5,
    "masked": true
   }
