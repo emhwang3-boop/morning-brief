@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 20:16",
+ "at": "2026-12-15 07:30",
  "rules": {
   "slots": 12,
   "tp": 15,
@@ -145,87 +145,87 @@
   },
   "SPY": {
    "name": "SPY",
-   "close": 705.29,
-   "r20": -6.8
+   "close": 697.43,
+   "r20": -7.5
   },
   "TLT": {
    "name": "TLT",
-   "close": 81.78,
-   "r20": 2.6
+   "close": 82.34,
+   "r20": 3.7
   }
  },
  "coin": {
   "BTC": {
-   "price": 46913.2,
-   "chg": -1.45,
-   "mom20": -21.59,
+   "price": 46340.9,
+   "chg": -2.65,
+   "mom20": -22.55,
    "state": "short",
    "new": false,
    "asof": "2026-12-14",
-   "turn": 807192987
+   "turn": 989032732
   },
   "ETH": {
-   "price": 1455.04,
-   "chg": -1.01,
-   "mom20": -13.4,
+   "price": 1421.23,
+   "chg": -3.31,
+   "mom20": -15.41,
    "state": "short",
    "new": false,
    "asof": "2026-12-14",
-   "turn": 385247390
+   "turn": 396930084
   },
   "ALT01": {
-   "price": 57.25,
-   "chg": -0.38,
-   "mom20": -17.85,
+   "price": 56.21,
+   "chg": -2.19,
+   "mom20": -19.34,
    "state": "short",
    "new": false,
    "asof": "2026-12-14",
-   "turn": 120814325,
-   "rank": 2,
+   "turn": 158914761,
+   "rank": 4,
    "masked": true
   },
   "ALT02": {
-   "price": 714.43,
-   "chg": -1.06,
-   "mom20": -3.43,
+   "price": 655.07,
+   "chg": -9.28,
+   "mom20": -11.45,
    "state": "short",
    "new": false,
    "asof": "2026-12-14",
-   "turn": 80000053,
+   "turn": 139286755,
    "rank": 3,
    "masked": true
   },
   "ALT03": {
-   "price": 0.7749,
-   "chg": -1.39,
-   "mom20": -16.24,
+   "price": 0.7551,
+   "chg": -3.91,
+   "mom20": -18.38,
    "state": "short",
    "new": false,
    "asof": "2026-12-14",
-   "turn": 53393493,
-   "rank": 4,
+   "turn": 66174984,
+   "rank": 5,
    "masked": true
   },
   "ALT04": {
-   "price": 445.34,
-   "chg": -0.86,
-   "mom20": -18.83,
+   "price": 439.7,
+   "chg": -2.11,
+   "mom20": -19.85,
    "state": "short",
    "new": false,
    "asof": "2026-12-14",
-   "turn": 39072563,
-   "rank": 1,
+   "turn": 43393106,
+   "rank": 2,
    "masked": true
   },
   "ALT05": {
-   "price": 0.04735,
-   "chg": -1.13,
-   "mom20": -14.41,
+   "price": 2.317,
+   "chg": -7.62,
+   "mom20": -19.83,
    "state": "short",
    "new": false,
    "asof": "2026-12-14",
-   "turn": 21403577,
-   "rank": 5,
+   "turn": 40515338,
+   "rank": 1,
    "masked": true
   }
  },
