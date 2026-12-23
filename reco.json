@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23 20:16",
+ "at": "2026-12-24 07:30",
  "rules": {
   "slots": 12,
   "tp": 15,
@@ -151,75 +151,75 @@
   },
   "SPY": {
    "name": "SPY",
-   "close": 731.48,
-   "r20": 6.0
+   "close": 734.44,
+   "r20": 1.7
   },
   "TLT": {
    "name": "TLT",
-   "close": 79.98,
-   "r20": -1.8
+   "close": 79.89,
+   "r20": -2.2
   }
  },
  "coin": {
   "BTC": {
-   "price": 47272.7,
-   "chg": -1.58,
-   "mom20": -10.56,
+   "price": 47166.0,
+   "chg": -1.81,
+   "mom20": -10.76,
    "state": "short",
    "new": false,
    "asof": "2026-12-23",
-   "turn": 1485186679
+   "turn": 1198877747
   },
   "ETH": {
-   "price": 1519.43,
-   "chg": -1.77,
-   "mom20": -5.89,
+   "price": 1527.35,
+   "chg": -1.26,
+   "mom20": -5.4,
    "state": "short",
    "new": false,
    "asof": "2026-12-23",
-   "turn": 683689408
+   "turn": 561886116
   },
   "ALT01": {
-   "price": 712.4,
-   "chg": -8.91,
-   "mom20": -24.57,
+   "price": 726.0,
+   "chg": -7.17,
+   "mom20": -23.13,
    "state": "short",
    "new": false,
    "asof": "2026-12-23",
-   "turn": 332081410,
+   "turn": 226941997,
    "rank": 1,
    "masked": true
   },
   "ALT02": {
-   "price": 59.06,
-   "chg": -2.23,
-   "mom20": -14.11,
+   "price": 59.22,
+   "chg": -1.97,
+   "mom20": -13.87,
    "state": "short",
    "new": false,
    "asof": "2026-12-23",
-   "turn": 253786635,
+   "turn": 204897915,
    "rank": 4,
    "masked": true
   },
   "ALT03": {
-   "price": 0.7672,
-   "chg": -1.58,
-   "mom20": -9.8,
+   "price": 0.7756,
+   "chg": -0.5,
+   "mom20": -8.82,
    "state": "short",
    "new": false,
    "asof": "2026-12-23",
-   "turn": 103713235,
+   "turn": 93545614,
    "rank": 3,
    "masked": true
   },
   "ALT04": {
-   "price": 450.8,
-   "chg": -2.25,
-   "mom20": -13.17,
+   "price": 455.6,
+   "chg": -1.21,
+   "mom20": -12.24,
    "state": "short",
    "new": false,
    "asof": "2026-12-23",
-   "turn": 64234564,
+   "turn": 49676556,
    "rank": 2,
    "masked": true
   },
@@ -230,7 +230,7 @@
    "state": "cash",
    "new": false,
    "asof": "2026-12-23",
-   "turn": 50594059,
+   "turn": 36398993,
    "rank": 5,
    "masked": true
   }
