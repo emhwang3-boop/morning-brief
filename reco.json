@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24 20:16",
+ "at": "2026-12-25 07:30",
  "rules": {
   "slots": 12,
   "tp": 15,
@@ -120,7 +120,7 @@
   "buy": []
  },
  "levu": {
-  "n": 3,
+  "n": 5,
   "buy": [
    {
     "code": "MASK15",
@@ -157,87 +157,87 @@
   },
   "SPY": {
    "name": "SPY",
-   "close": 734.44,
-   "r20": 2.2
+   "close": 740.23,
+   "r20": 3.3
   },
   "TLT": {
    "name": "TLT",
-   "close": 79.89,
-   "r20": -2.0
+   "close": 79.67,
+   "r20": -3.1
   }
  },
  "coin": {
   "BTC": {
-   "price": 48231.2,
-   "chg": 2.47,
-   "mom20": 6.0,
+   "price": 49433.2,
+   "chg": 5.03,
+   "mom20": 8.64,
    "state": "short",
    "new": false,
    "asof": "2026-12-24",
-   "turn": 1001001315
+   "turn": 1435773794
   },
   "ETH": {
-   "price": 1563.93,
-   "chg": 2.47,
-   "mom20": 10.57,
+   "price": 1566.22,
+   "chg": 2.62,
+   "mom20": 10.73,
    "state": "short",
    "new": false,
    "asof": "2026-12-24",
-   "turn": 506045494
+   "turn": 662531163
   },
   "ALT01": {
-   "price": 60.48,
-   "chg": 2.09,
-   "mom20": 4.98,
+   "price": 61.37,
+   "chg": 3.6,
+   "mom20": 6.53,
    "state": "short",
    "new": false,
    "asof": "2026-12-24",
-   "turn": 181731848,
+   "turn": 225624312,
    "rank": 5,
    "masked": true
   },
   "ALT02": {
-   "price": 747.3,
-   "chg": 4.84,
-   "mom20": -18.23,
+   "price": 0.8111,
+   "chg": 4.63,
+   "mom20": 10.26,
    "state": "short",
    "new": false,
    "asof": "2026-12-24",
-   "turn": 152416862,
-   "rank": 2,
-   "masked": true
-  },
-  "ALT03": {
-   "price": 0.7863,
-   "chg": 1.43,
-   "mom20": 6.89,
-   "state": "short",
-   "new": false,
-   "asof": "2026-12-24",
-   "turn": 94323169,
+   "turn": 149731609,
    "rank": 4,
    "masked": true
   },
-  "ALT04": {
-   "price": 461.6,
-   "chg": 1.67,
-   "mom20": 7.23,
+  "ALT03": {
+   "price": 804.4,
+   "chg": 12.85,
+   "mom20": -11.98,
    "state": "short",
    "new": false,
    "asof": "2026-12-24",
-   "turn": 37012946,
-   "rank": 1,
+   "turn": 146007655,
+   "rank": 3,
+   "masked": true
+  },
+  "ALT04": {
+   "price": 464.9,
+   "chg": 2.4,
+   "mom20": 8.0,
+   "state": "short",
+   "new": false,
+   "asof": "2026-12-24",
+   "turn": 53804262,
+   "rank": 2,
    "masked": true
   },
   "ALT05": {
-   "price": 0.1322,
-   "chg": 4.84,
-   "mom20": 55.16,
-   "state": "cash",
+   "price": 0.0666,
+   "chg": 20.92,
+   "mom20": 107.09,
+   "state": "long",
    "new": false,
    "asof": "2026-12-24",
-   "turn": 34231905,
-   "rank": 3,
+   "turn": 39007641,
+   "rank": 1,
    "masked": true
   }
  },
